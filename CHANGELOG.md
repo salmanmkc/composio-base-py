@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.28.0 (2026-02-20)
+
+Full Changelog: [v1.27.0...v1.28.0](https://github.com/ComposioHQ/composio-base-py/compare/v1.27.0...v1.28.0)
+
+### Features
+
+* **api:** api update ([d032efc](https://github.com/ComposioHQ/composio-base-py/commit/d032efc7b94ae255fb4af0834a0a8a2bd36b151f))
+* **api:** api update ([39b01b5](https://github.com/ComposioHQ/composio-base-py/commit/39b01b56b2c2cf132d6a4eb87c69e731e2e958e1))
+* **api:** api update ([4f1823d](https://github.com/ComposioHQ/composio-base-py/commit/4f1823d933c2a76ce1bb7dbce28b5dd5a5256f5e))
+* **api:** api update ([41f97b5](https://github.com/ComposioHQ/composio-base-py/commit/41f97b55e35098c59ea5d995c35550f65d88a3fe))
+* **api:** api update ([4c6ecfe](https://github.com/ComposioHQ/composio-base-py/commit/4c6ecfe21cac7ffcbf220e670372db98e845b2f1))
+* **api:** api update ([73032f8](https://github.com/ComposioHQ/composio-base-py/commit/73032f85274ea631f416a118fec3b207f2d2c063))
+* **api:** api update ([af48bb2](https://github.com/ComposioHQ/composio-base-py/commit/af48bb2f09a2677b0e69bdecc37f6e73595d5d9c))
+* **client:** add custom JSON encoder for extended type support ([d774c24](https://github.com/ComposioHQ/composio-base-py/commit/d774c2460b2b7c36e4f2c7e14187b31d398a87c4))
+
+
+### Chores
+
+* **ci:** upgrade `actions/github-script` ([7e06e83](https://github.com/ComposioHQ/composio-base-py/commit/7e06e835445d65b500759141a12d2f9b93593a88))
+* format all `api.md` files ([3372c7a](https://github.com/ComposioHQ/composio-base-py/commit/3372c7a171c8d7cad05988c2adaf78a4750674f3))
+* **internal:** bump dependencies ([05a491e](https://github.com/ComposioHQ/composio-base-py/commit/05a491e9af420488ca09fac02a2067070d1706b7))
+* **internal:** fix lint error on Python 3.14 ([160e229](https://github.com/ComposioHQ/composio-base-py/commit/160e2290f278b14d06c68d47a2fb3699849c9006))
+* update mock server docs ([2181b43](https://github.com/ComposioHQ/composio-base-py/commit/2181b43048835ac3636e12f4359d77e4da42d4e3))
+
 ## 1.27.0 (2026-01-22)
 
 Full Changelog: [v1.26.0...v1.27.0](https://github.com/ComposioHQ/composio-base-py/compare/v1.26.0...v1.27.0)
